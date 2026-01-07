@@ -1,0 +1,68 @@
+<html>
+<head>
+<title>Computer Quiz</title>
+</head>
+<body>
+
+<h1>Interactive Quiz</h1>
+
+<script>
+const q = {
+  1: "central processing unit",
+  2: "cpu",
+  3: "random access memory",
+  4: "keyboard",
+  5: "hypertext markup language"
+};
+
+function submitAnswer(id) {
+  const userAns = document.getElementById("q" + id).value.trim().toLowerCase();
+  const out = document.getElementById("a" + id);
+
+  if (userAns === q[id]) {
+    out.innerText = "Correct";
+  } else {
+    out.innerText = "Wrong. Answer: " + q[id];
+  }
+}
+</script>
+
+<ol>
+<li>
+What is the full form of CPU?<br>
+<input type="text" id="q1">
+<button onclick="submitAnswer(1)">Submit</button>
+<p id="a1"></p>
+</li>
+
+<li>
+What is the brain of the computer?<br>
+<input type="text" id="q2">
+<button onclick="submitAnswer(2)">Submit</button>
+<p id="a2"></p>
+</li>
+
+<li>
+What is the full form of RAM?<br>
+<input type="text" id="q3">
+<button onclick="submitAnswer(3)">Submit</button>
+<p id="a3"></p>
+</li>
+
+<li>
+Which device is used to type text?<br>
+<input type="text" id="q4">
+<button onclick="submitAnswer(4)">Submit</button>
+<p id="a4"></p>
+</li>
+
+<li>
+What is the full form of HTML?<br>
+<input type="text" id="q5">
+<button onclick="submitAnswer(5)">Submit</button>
+<p id="a5"></p>
+</li>
+</ol>
+
+</body>
+</html>
